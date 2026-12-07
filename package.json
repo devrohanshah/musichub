@@ -1,0 +1,17 @@
+{
+  "name": "moveon-music",
+  "version": "1.0.0",
+  "description": "MoveOn Music Web App built with HTML, CSS, JS, Node.js, and Express.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
